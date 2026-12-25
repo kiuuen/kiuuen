@@ -1,16 +1,14 @@
-### `kiuuen`
+#### Currently Building
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript" width="40" height="40" />
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" title="Python" width="40" height="40" />
-  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" alt="C++" title="C++" width="40" height="40" />
-  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite" title="SQLite" width="40" height="40" />
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git" width="40" height="40" />
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux" width="40" height="40" />
-</p>
+> **`sportsbook-engine`** &nbsp;·&nbsp; `private` &nbsp;·&nbsp; `active`
+>
+> Async multi-target sportsbook odds ingestion & bonus-promotion tracking — Chrome CDP schema discovery, SQLite persistence, FastAPI + Vue dashboard.
 
-#### Projects
+#### Stack
 
-| Repo | Description | Status |
-| :--- | :--- | :--- |
-| **sportsbook-engine** (private) | Async multi-target sportsbook odds ingestion & bonus-promotion tracking — Chrome CDP schema discovery, SQLite persistence, FastAPI + Vue dashboard | `Active` |
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9)
+![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9)
+![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=c9d1d9)
+![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=c9d1d9)
+![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9)
+![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9)
