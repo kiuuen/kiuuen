@@ -1,3 +1,5 @@
+![kiuuen](./header.svg)
+
 #### Currently Building
 
 > **`sportsbook-engine`** &nbsp;·&nbsp; `private` &nbsp;·&nbsp; `active`
@@ -6,9 +8,16 @@
 
 #### Stack
 
+<sub>LANGUAGES</sub><br/>
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=c9d1d9)
 ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=c9d1d9)
 ![C++](https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&logo=cplusplus&logoColor=c9d1d9)
+![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=c9d1d9)
+
+<sub>DATA &amp; TOOLS</sub><br/>
 ![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=c9d1d9)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=c9d1d9)
+![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=c9d1d9)
+![Vue](https://img.shields.io/badge/Vue-161b22?style=flat-square&logo=vuedotjs&logoColor=c9d1d9)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=c9d1d9)
 ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=c9d1d9)
