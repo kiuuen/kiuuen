@@ -1,4 +1,4 @@
-![kiuuen](./header.svg)
+<img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/header.svg" alt="kiuuen" width="100%" />
 
 #### Currently Building
 
