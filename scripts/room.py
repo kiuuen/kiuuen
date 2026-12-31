@@ -192,24 +192,25 @@ NAME = {k: v.split("/") for k, v in {
     "n": "......./......./......./......./#.####./#######/##...##/##...##/##...##/##...##/##...##/##...##",
 }.items()}
 
+# A little wax ghost. The top three rows are left free for its wick.
 GHOST = """
+................
+................
+................
 .....eeeeee.....
 ...eeggggggee...
-..eggggggggggs..
-.egggggggggggss.
-.egggggggggggss.
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggggsse
-eggggggggggsssse
-egggggggsggsssse
-egge.eggse.esse.
-.ee...eee...ee..
+..egggggggggse..
+..egggggggggse..
+.egggggggggggse.
+.egggggggggggse.
+.egggggggggggse.
+.eggggggggggsse.
+.eggsggggggssse.
+eggggsggggggssse
+eggggsgggsgggsse
+egggggggggsggsse
+egeggggeggggesse
+.e.eeee.eeee.ee.
 """.split()
 
 MONITOR = """
@@ -386,18 +387,22 @@ def draw(data, palette, night):
     base.rect(mx + 1, 122, 18, 1, "line").rect(mx + 1, 126, 18, 1, "line")
     gx, gy = 220, 114
     base.bitmap(gx, gy, GHOST, {"e": "edge", "g": "ghost", "s": "ghostsh"})
+    base.rect(gx + 7, gy + 2, 1, 1, "wick")
     if data["awake"]:
         for j, (indent, width) in enumerate(((0, 6), (2, 7), (2, 4))):
             base.rect(mx + 4 + indent, my + 4 + j * 2, width, 1, "teal")
         moving.append(("cursor", Layer().rect(mx + 11, my + 8, 2, 1, "ink")))
-        base.rect(gx + 4, gy + 7, 3, 1, "face").rect(gx + 9, gy + 7, 3, 1, "face")
+        for name, tip in (("fa", 7), ("fb", 8)):
+            moving.append((name, Layer().rect(gx + tip, gy - 1, 1, 1, "flame")
+                           .rect(gx + 7, gy, 2, 2, "flame").rect(gx + 15 - tip, gy + 1, 1, 1, "core")))
+        base.rect(gx + 5, gy + 7, 2, 1, "face").rect(gx + 9, gy + 7, 2, 1, "face")
         moving.append(("eyes", Layer().rect(gx + 4, gy + 8, 2, 1, "face")
                        .rect(gx + 10, gy + 8, 2, 1, "face")))
         base.rect(gx + 7, gy + 10, 2, 1, "face")
         moving.append(("tear", Layer().rect(gx + 4, gy + 9, 1, 2, "teal")))
     else:
         base.rect(gx + 4, gy + 8, 3, 1, "face").rect(gx + 9, gy + 8, 3, 1, "face")
-        base.rect(gx + 7, gy + 10, 1, 1, "face")
+        base.rect(gx + 7, gy + 10, 2, 1, "face")
         zed = Layer()
         zed.text(gx + 17, gy - 8, "z", "muted")
         moving.append(("zed", zed))
@@ -437,7 +442,7 @@ def readme_block(data):
     closed = sum(c for c, _ in data["tracker"].values())
     total = sum(t for _, t in data["tracker"].values())
     scale = stones_scale(data["tracker"])
-    stone = "one item" if scale == 1 else f"{scale} items"
+    stone = "one issue" if scale == 1 else f"{scale} issues"
     alt = (f"kiuuen: backend, CLI, databases. A pixel-art room where a small ghost sits by a monitor. "
            f"Commits on {active} of the last {WEEKS * 7} days; {closed} of {total} tracker items closed; "
            f"most used languages: {', '.join(data['languages'])}.")
@@ -447,7 +452,7 @@ def readme_block(data):
   <img src="{RAW}/room-light.svg" width="{W * SCALE}" alt="{alt}">
 </picture>
 
-<sub>Each candle is a week, taller for every day with a commit. Each stone is {stone} on the tracker, solid once closed. The books are the languages I use, most used at the bottom.</sub>
+<sub>candle = week, height = days with commits · stone = {stone}, solid = closed · books = top languages · [redrawn every 8h](.github/workflows/room.yml)</sub>
 {END}"""
 
 
