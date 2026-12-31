@@ -7,12 +7,24 @@
 <sub>candle = week, height = days with commits · stone = one issue, solid = closed · books = top languages · [redrawn every 8h](.github/workflows/room.yml)</sub>
 <!-- room:end -->
 
-#### Open Source
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/building-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/building-light.svg" alt="Building"></picture></h3>
 
-> **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** &nbsp;·&nbsp; [#24255](https://github.com/cheaper-inference/OmniRoute/pull/24255) &nbsp;·&nbsp; `merged`
->
-> Align `eval run` CLI command with synchronous `/api/evals` contract.
+**kiuuen/sportsbook-engine** &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/private-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/private-light.svg" alt="private" align="absmiddle"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/active-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/active-light.svg" alt="active" align="absmiddle"></picture>
 
-> **[neetcode-submissions](https://github.com/kiuuen/neetcode-submissions)** &nbsp;·&nbsp; `public`
->
-> NeetCode problem submissions in C++.
+Finds the data endpoints behind sportsbook sites from browser traffic, replays them, and normalizes each provider's payloads into one view of events and odds. Read-only: it never places bets.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/discovery-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/discovery-light.svg" alt="" align="absmiddle"></picture> &nbsp;**discovery** &nbsp;Chrome DevTools Protocol capture, scored by a heuristic classifier
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/ingestion-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/ingestion-light.svg" alt="" align="absmiddle"></picture> &nbsp;**ingestion** &nbsp;HTTP and WebSocket replay, provider adapters, cross-book event matching
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/promotions-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/promotions-light.svg" alt="" align="absmiddle"></picture> &nbsp;**promotions** &nbsp;LLM-extracted terms, rule-based validation, manual review queue
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/console-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/console-light.svg" alt="" align="absmiddle"></picture> &nbsp;**console** &nbsp;FastAPI backend and Vue frontend, partly wired
+
+<sub>Python · asyncio · curl_cffi · websockets · SQLite · FastAPI · Vue · TypeScript</sub>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/open-source-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/open-source-light.svg" alt="Open Source"></picture></h3>
+
+**[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** · [#24255](https://github.com/cheaper-inference/OmniRoute/pull/24255) <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/merged-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/merged-light.svg" alt="merged" align="absmiddle"></picture>
+
+Align `eval run` CLI command with synchronous `/api/evals` contract.
