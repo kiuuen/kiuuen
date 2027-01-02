@@ -28,3 +28,7 @@ Finds the data endpoints behind sportsbook sites from browser traffic, replays t
 **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** · [#24255](https://github.com/cheaper-inference/OmniRoute/pull/24255) <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/merged-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/merged-light.svg" alt="merged" align="absmiddle"></picture>
 
 Align `eval run` CLI command with synchronous `/api/evals` contract.
+
+**[ordewell/ordewell](https://github.com/ordewell/ordewell)** · [#1047](https://github.com/ordewell/ordewell/pull/1047) <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/merged-dark.svg"><img src="https://raw.githubusercontent.com/kiuuen/kiuuen/main/assets/signs/merged-light.svg" alt="merged" align="absmiddle"></picture>
+
+Hand a loop check its previous findings after a reload.
